@@ -1,3 +1,5 @@
+# pixel seviyesinde mantıksal işlemler
+
 import cv2
 import cv2 as cv
 import numpy as np
@@ -39,3 +41,15 @@ cv2.waitKey(0)
 dst3 = cv.bitwise_and(dst1, dst1)
 cv2.imshow('dst3', dst3)
 cv2.waitKey(0)
+
+# bitwise_not
+# piksel değerlerini ters çevirir
+src = cv.imread('picture.png')
+cv.namedWindow('input', cv.WINDOW_AUTOSIZE)
+cv.imshow('input', src)
+cv.waitKey(1)
+
+dst = cv.bitwise_not(src)
+cv.imshow('dst', dst)
+cv.waitKey(1)
+
